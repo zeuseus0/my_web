@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: white;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        /* Navigation */
+        nav {
+            background-color: black;
+            padding: 1rem 0;S
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+        
+        .logo {
+            color: white;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin-right: 2rem;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: #3498db;
+        }
+        
+        /* Main Content */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 20px;
+        }
+        
+        h1 {
+            text-align: center;
+            margin-bottom: 1.5rem;
+            color: #2c3e50;
+        }
+        
+        .intro {
+            text-align: left ;
+            max-width: auto;
+            margin: 4rem auto 2rem;
+            color: #555;
+        }
+		
+		
+		
+        /*  images  */
+        .images {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 2fr));
+            gap: 25px;
+            margin-top: 2rem;
+        }
+        
+        .images-item {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            background-color: white;
+        }
+        
+        .images-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+        
+        .images-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .images-caption {
+            padding: 15px;
+            text-align: letf;
+        }
+    
+        /* Footer */
+        footer {
+            background-color: black;
+            color: white;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+        
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            padding: 0 20px;
+        }
+        
+        .footer-section {
+            flex: 1;
+            margin-right: 2rem;
+        }
+        
+        .footer-section:last-child {
+            margin-right: 0;
+        }
+        
+        .footer-section h3 {
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+        
+        .footer-section p, .footer-section a {
+            color: #ecf0f1;
+            margin-bottom: 0.5rem;
+            display: block;
+            text-decoration: none;
+        }
+        
+        .footer-section a:hover {
+            color: #3498db;
+        }
+        
+        .copyright {
+            text-align: center;
+            margin-top: 2rem;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-container {
+                flex-direction: column;
+            }
+            
+            .nav-links {
+                margin-top: 1rem;
+            }
+            
+            .nav-links li {
+                margin: 0 1rem;
+            }
+            
+            .footer-content {
+                flex-direction: column;
+            }
+            
+            .footer-section {
+                margin-right: 0;
+                margin-bottom: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Networkers</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- Main Content -->
+    <div class="container">
+        <h1><strong> FOR ALL YOUR NETWORKING NEEDS </strong></h1>
+        <p class="intro"><strong>Who We Are</strong><br>
+Networkers is a premier, forward-thinking provider of integrated networking and IT infrastructure solutions. Founded on the principle that robust and intelligent connectivity is the backbone of modern business, we empower organizations to thrive in a digitally-driven world. We are more than just technicians; we are strategic partners dedicated to designing, implementing, and managing the networks that fuel innovation, collaboration, and growth.
+Our team of certified engineers and consultants brings decades of combined experience, ensuring that we deliver not just technology, but tangible business outcomes.<br>
+<br>
+<strong>OUR MISSION</strong><br>
+To architect, secure, and optimize the digital connectivity that enables our clients to operate with unparalleled efficiency, agility, and confidence. We strive to be the most trusted and responsive partner in our clients' technological evolution.<br>
+<br>
+<strong>OUR VISION</strong><br>
+To create a seamlessly connected future where technology is an enabler, not a barrier. We envision a world where every business, regardless of size, can leverage enterprise-grade networking to achieve its full potential.<br>
+<br>
+<strong>Our Core Values</strong><br>
+Excellence & Expertise: We are lifelong learners, committed to mastering the latest technologies and industry best practices.<br>
+
+Partnership & Collaboration: We view our clients as partners. Your success is our success, and we work collaboratively to achieve your goals.<br>
+
+Integrity & Trust: We are honest, transparent, and accountable in all our interactions, building relationships founded on trust.<br>
+
+Innovation & Agility: We proactively seek out and implement cutting-edge solutions that provide a competitive edge.<br>
+
+Reliability & Responsiveness: We are there when you need us, providing dependable support and swift resolutions.<br>
+
+Our Services
+Networkers offers a comprehensive suite of services to meet all your networking needs.<br>
+
+
+Ready to build a stronger network? Contact us today for a free consultation and network assessment.</p><br>
+
+
+<h1><strong> OUR DEVELOPERS AND PARTNERS </strong></h1>
+
+<div class="images">
+        <div class="images-item">
+            <img src="../images/ren.jpeg" alt="Emmanuel Munkombwe" class="images-img">
+            <div class="images-caption">
+                <h3>Emmanuel Munkombwe<br>SIN:2010935921</h3>
+                <p>A skilled and passionate web developer at ICU ZAMBIA with a deep-seated drive for crafting clean, efficient, and impactful web experiences.</p>
+            </div>
+        </div>
+            
+            <div class="images-item">
+                <img src="../images/Icu_logo-2.webp" alt="ICU" class="images-img">
+                <div class="images-caption">
+                    <h3>Information and Communications University Zambia <br>(ICU Zambia)</h3>
+                    <p> is a higher education institution specializing in information and communications technology, business, and related fields.</p>
+                </div>
+            </div>
+            
+            <div class="images-item">
+                <img src="../images/ZRDC.jpg" alt="ZRDC" class="images-img">
+                <div class="images-caption">
+                    <h3>Zambia Research and Development Centre.</h3>
+                    <p>A leading research and innovation hub driving sustainable development in Zambia. Explore our work in poverty alleviation, e-governance, education, and science & technology. </p>
+                </div>
+            </div>
+</div>
+		
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>We are passionate photographers dedicated to capturing the beauty of our world and sharing it with others.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Links</h3>
+                <a href="index.html">Home</a>
+                 <a href="https://icuzambia.net/">ICU zambia</a>
+                <a href="https://zrdc.org/">ZRDC</a>
+            </div>
+            
+            <div class="footer-section">
+               <h3>Contact Info</h3>
+                <p>Email: munkombwe.emmanuel@protonmail.com</p>
+                <p>Phone: +260 966 460996</p>
+                <p>Address: Lusaka, zambia</p>
+				<p>Sin: 2010935921</p>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2025 NETWORKERS. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
+
